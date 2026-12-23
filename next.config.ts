@@ -22,6 +22,10 @@ const nextConfig: NextConfig = {
         source: "/modul/:slug/ask-ai",
         destination: `${backendUrl}/modul/:slug/ask-ai`,
       },
+      {
+        source: "/modul/:slug/student-name",
+        destination: `${backendUrl}/modul/:slug/student-name`,
+      },
     ];
   },
 };
